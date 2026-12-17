@@ -1,5 +1,7 @@
 # tg-ai-analyzer
 
+📖 **Batafsil maqola (o'zbekcha):** [tg-ai-analyzer: Telegram chatlaridan savolga javob topadigan agent](https://blog.abdusoft.uz/telegram-chat-ai-agent)
+
 ![Python](https://img.shields.io/badge/python-3.12-blue)
 ![Telethon](https://img.shields.io/badge/Telethon-MTProto-2CA5E0?logo=telegram&logoColor=white)
 ![aiogram](https://img.shields.io/badge/aiogram-3.x-2CA5E0)
